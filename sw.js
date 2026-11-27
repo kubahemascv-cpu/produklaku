@@ -1,6 +1,6 @@
 // SW Tanya Sampai Beli — network-first untuk HTML, cache-first untuk aset statis.
 // Naikkan angka CACHE setiap kali index.html berubah.
-const CACHE = 'tanya-beli-v2';
+const CACHE = 'tanya-beli-v3';
 const ASSETS = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
